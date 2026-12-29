@@ -2,6 +2,8 @@
 
 This project is a high-performance, secure Multi-process TCP Server developed as part of the Network Programming (IE2102) module. The server is written in C and handles concurrent client connections using the `fork()` system call.
 
+You can use the Python client to create an account and log in. The server starts a separate process for each connection, so several people can use it at the same time.
+
 **Student Name:** Nimesh Alwis  
 **Student ID:** IT23381018  
 **University:** Sri Lanka Institute of Information Technology (SLIIT)
